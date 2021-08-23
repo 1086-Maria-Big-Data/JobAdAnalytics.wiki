@@ -5,5 +5,6 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Quick Navigation
 **About JobAdAnalytics** | **Team Organization** |  **Meeting Notes** |
 -------------------|-------------------|-----------------|
+![About](https://user-images.githubusercontent.com/5702229/130501098-649d6e93-73bb-409f-a1d3-8de59d0a6b99.png)|![Team Organization](https://user-images.githubusercontent.com/5702229/130501134-5c04d65f-81eb-44c6-b7be-8dec95aab3d5.png)|![Meeting Notes](https://user-images.githubusercontent.com/5702229/130501158-56c9ae1f-564c-4fe0-96a2-9f2ac5bd6518.png)|
 [About JobAdAnalytics](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/wiki/Project-Description)|[Team Organization](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/wiki/Team-Organization)|[Meeting Notes](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/wiki/Meeting-Notes)|
 What JobAdAnalytics is and why we are building it|Team members, roles, and contact information|Notes on our meetings|
