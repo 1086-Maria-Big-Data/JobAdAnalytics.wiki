@@ -7,7 +7,7 @@
 * Jin
 * Will
 ## Job Posting Spikes
-* **Team Lead **: Vincent
+* **Team Lead**: Vincent
 * Mark
 * Miguel
 ## Largest Job Seekers
