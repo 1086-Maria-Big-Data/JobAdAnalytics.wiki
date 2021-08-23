@@ -4,3 +4,5 @@
 # Teams
 ## Entry Level Experience
 * **Team Lead**: Justin
+* Jin
+* Will
