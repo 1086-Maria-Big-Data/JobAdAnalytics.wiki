@@ -8,3 +8,7 @@ The purpose of this project is to make use of multiple big data tools to develop
 
 1. Entry Level Experience
 > What percentage of entry level tech jobs require previous experience?
+2. Job Posting Spikes
+3. Largest Job Seekers
+4. Tech Job Posting Trends
+5. Percent of Relatively Infrequent Job Seekers
