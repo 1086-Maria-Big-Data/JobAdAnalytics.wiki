@@ -1,6 +1,6 @@
 **Team Organization** page
 
 
-# Team 1
+# Teams
 ## Entry Level Experience
-### Team Lead: Justin
+* **Team Lead**: Justin
