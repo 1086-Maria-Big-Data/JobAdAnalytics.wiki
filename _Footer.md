@@ -1,15 +1,15 @@
 Kyle (Tech Job Posting Trends)
-Brian
-Shahrez
+* Brian
+* Shahrez
 Justin (Entry Level Experience)
-Jin
-Will
+* Jin
+* Will
 Vincent (Job Posting Spikes)
-Mark
-Miguel
+* Mark
+* Miguel
 Devin (Largest Job Seekers)
-Jesse
-Hong
+* Jesse
+* Hong
 Gabriel (Percent of Relatively Infrequent Job Seekers)
-Sammy
-Manoj
+* Sammy
+* Manoj
