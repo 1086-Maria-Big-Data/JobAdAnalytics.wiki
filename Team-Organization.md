@@ -2,6 +2,9 @@
 
 
 # Teams
+
+## Data Processing
+* **Team Lead**: Russel
 ## Entry Level Experience
 * **Team Lead**: Justin
 * Jin
