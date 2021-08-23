@@ -12,7 +12,7 @@ The purpose of this project is to make use of multiple big data tools to develop
 > Is there a significant spike in tech job postings at the end of business quarters?
 If so, which quarter spikes the most?
 3. Largest Job Seekers
-> What are the three companies posting the most tech job ads
+> What are the three companies posting the most tech job ads?
 4. Tech Job Posting Trends
 > Is there a general trend in tech job postings over the past year?
 What about the past month?
