@@ -1,6 +1,6 @@
 Below are the core queries for the project. Each query is listed along with the methodology of how the query was executed and what was selected for within the refined dataset (After Preprocessing).
 
-## Entry Level Experience
+### Entry Level Experience
 What percentage of entry level tech jobs require previous experience?
 
 ## Job Posting Spikes
