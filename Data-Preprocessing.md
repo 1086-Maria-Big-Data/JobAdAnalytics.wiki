@@ -13,4 +13,8 @@ The big data provided was from the Common Crawl dataset. The dataset was housed 
 ### Utilizing Amazon EMR 
 Due to the extremely large dataset, only a single crawl could be used to test the preprocessing code locally. Once the code ran successfully on a local machine, the code was then adopted to run on Amazon EMR. This involved packaging the program as a .jar file and submitting it to EMR as a spark-submit to run on a cluster. The results could then be written to a separate S3 bucket. 
 
-## WARC
+## Methods 
+### WARC, WAT, and WET
+Initially, the team thought using the WET files would be the best approach, as these file contain the extracted plaintext from the crawled webpages. It was also thought that the WAT files would be useful as they contain computed metadata which would allow for more filtering options, such as the host ip address. However, it was concluded that using the WARC files from the crawl was the best option. It was a challenge to find libraries capable of reading 
+the WET and WAT, and a library for the parsing WARC files was avaliable called ArchiveSpark. 
+_https://github.com/helgeho/ArchiveSpark_
