@@ -1,3 +1,5 @@
+### Initial Steps
+The dataset was first explored using Amazon Athena. This allowed queries to be executed on the ccindex and it familiarized the team with the ccindex. 
 ### Filtering Process
 The big data provided was from the Common Crawl dataset. The dataset was housed in an AWS S3 bucket. The massive dataset was refined through a series of steps:
 1) The dataset was reduced to the crawls from 2018 onward.
