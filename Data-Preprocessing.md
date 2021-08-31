@@ -1,4 +1,3 @@
-# Data Preprocessing
 The big data provided was from the Common Crawl dataset. The dataset was housed in an AWS S3 bucket. The massive dataset was refined through a series of steps:
 1) The dataset was reduced to the crawls from 2018 onward.
 2) The ccindex was then used to further refine the dataset.
