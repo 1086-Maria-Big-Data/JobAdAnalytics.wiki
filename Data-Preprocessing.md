@@ -9,3 +9,4 @@ The big data provided was from the Common Crawl dataset. The dataset was housed 
 
 * Only crawls with a "content_languages" value of "eng".
 3) The remaining WARC files were then sorted through with individual filters such as word counts, tag counts, and word finds.
+### Utilizing Amazon EMR 
