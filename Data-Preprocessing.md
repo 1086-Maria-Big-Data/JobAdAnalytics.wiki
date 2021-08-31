@@ -1,3 +1,4 @@
+## Process
 ### Initial Steps
 The dataset was first explored using Amazon Athena. This allowed queries to be executed on the ccindex and it familiarized the team with the ccindex. 
 ### Filtering Process
@@ -11,3 +12,5 @@ The big data provided was from the Common Crawl dataset. The dataset was housed 
 3) The remaining WARC files were then sorted through with individual filters such as word counts, tag counts, and word finds.
 ### Utilizing Amazon EMR 
 Due to the extremely large dataset, only a single crawl could be used to test the preprocessing code locally. Once the code ran successfully on a local machine, the code was then adopted to run on Amazon EMR. This involved packaging the program as a .jar file and submitting it to EMR as a spark-submit to run on a cluster. The results could then be written to a separate S3 bucket. 
+
+## WARC
