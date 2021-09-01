@@ -24,6 +24,10 @@
 ## Tech Job Posting Trends
 * **Team Lead**: Kyle
 * Brian
+<div>
+<img src="https://github.com/1086-Maria-Big-Data/JobAdAnalytics/blob/main/GitHubPictures/Brian.jpg" width=100>
+</div>
+
 * Shahrez
 ## Percent of Relativiely Infrequent Job Seekers
 * **Team Lead**: Gabriel
