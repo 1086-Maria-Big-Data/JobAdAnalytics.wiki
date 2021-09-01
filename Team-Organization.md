@@ -11,9 +11,10 @@
 * Will
 ## Job Posting Spikes
 * **Team Lead**: Vincent
-<div align="left">
-  <img src="/GitHubPictures/Vincent.jpg" width="300">
+<div>
+<img src="https://github.com/1086-Maria-Big-Data/JobAdAnalytics/blob/main/GitHubPictures/Vincent.jpg" width=100>
 </div>
+
 * Mark
 * Miguel
 ## Largest Job Seekers
@@ -27,7 +28,8 @@
 ## Percent of Relativiely Infrequent Job Seekers
 * **Team Lead**: Gabriel
 <div align="left">
-  <img src="/GitHubPictures/Gabriel.png" width="300">
+<img src="https://github.com/1086-Maria-Big-Data/JobAdAnalytics/blob/main/GitHubPictures/Gabriel.png" width=100>
 </div>
+
 * Sammy
 * Manoj
