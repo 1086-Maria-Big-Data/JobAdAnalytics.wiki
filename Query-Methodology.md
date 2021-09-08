@@ -8,8 +8,7 @@ What percentage of entry level tech jobs require previous experience?
 ### Job Posting Spikes
 Is there a significant spike in tech job postings at the end of business quarters?
 If so, which quarter spikes the most?
-* To fulfill this query we used the filtered index data. The data was partitioned by month and year and then each business quarter. The was a slight downward trend towards the end of each business quarter. The data was then furthered partitioned by the appearance of programming language
-
+* * To fulfill this query we used the filtered index data. The data was partitioned by month and year and then each business quarter. This was done using the schema for fetch_month and fetch_year. The was a slight downward trend towards the end of each business quarter. The data was read form AWS S3 buckets and written in parquet format to a separate S3 bucket. The data was then furthered partitioned by the appearance of certain programming languages within the filtered index url. These included 
 ### Largest Job Seekers
 What are the three companies posting the most tech job ads?
 
