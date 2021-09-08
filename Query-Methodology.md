@@ -15,6 +15,8 @@ What are the three companies posting the most tech job ads?
 ### Tech Job Posting Trends
 Is there a general trend in tech job postings over the past year?
 What about the past month?
+* First method to fulfill query found in techJobs.scala. Searched each WARC file and performed word count of all this files. Then filtered this word count to get only the tech job terms and selected for each date.
+* Second method to fulfill query found in techJobsTrends.scala. Searched urls in filtered index for tech job terms (data, developer, and web). Grouped the count of each terms appearances for each date.
 
 ### Percent of Relatively Infrequent Job Seekers
 What percent of tech job posters post no more than three job ads a month?
