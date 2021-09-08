@@ -11,4 +11,6 @@ What JobAdAnalytics is and why we are building it|Team members, roles, and conta
 
 **Stretch Goals** | **Data Pre-Processing** |
 ---------|----------|
+![test](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/blob/main/GitHubPictures/StretchGoalIcon.svg)|![test](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/blob/main/GitHubPictures/databaseicon.svg)|
 [Stretch Goals](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/wiki/Stretch-Goals)|[Data Pre-Processing](https://github.com/1086-Maria-Big-Data/JobAdAnalytics/wiki/Data-Preprocessing)
+Goals beyond the MVP|How we processed the data
