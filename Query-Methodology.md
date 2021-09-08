@@ -8,7 +8,7 @@ What percentage of entry level tech jobs require previous experience?
 ### Job Posting Spikes
 Is there a significant spike in tech job postings at the end of business quarters?
 If so, which quarter spikes the most?
-* Each business quarter is three months. To fulfill this query we could filter the data for the each month of each business quarter and compare the average amount of tech postings during the first two months of each quarter to the last month of each quarter. This would give us about 10 business quarters worth of data to analyze this trend. If no significant data arises we could also divide the business quarters into weeks and see if any significant data come from later weeks. 
+* To fulfill this query we used the filtered index data. The data was partitioned by month and year and then each business quarter. The was a slight downward trend towards the end of each business quarter. The data was then furthered partitioned by the appearance of programming language
 
 ### Largest Job Seekers
 What are the three companies posting the most tech job ads?
